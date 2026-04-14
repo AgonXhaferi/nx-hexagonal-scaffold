@@ -1,0 +1,20 @@
+{
+  "name": "hexagonal",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/architecture/backend/hexagonal/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/architecture/backend/hexagonal",
+        "tsConfig": "libs/architecture/backend/hexagonal/tsconfig.lib.json",
+        "packageJson": "libs/architecture/backend/hexagonal/package.json",
+        "main": "libs/architecture/backend/hexagonal/src/index.ts",
+        "assets": ["libs/architecture/backend/hexagonal/*.md"]
+      }
+    }
+  }
+}

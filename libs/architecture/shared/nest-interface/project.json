@@ -1,0 +1,19 @@
+{
+  "name": "shared-nest-interface",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/architecture/shared/nest-interface/src",
+  "projectType": "library",
+  "tags": [],
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/architecture/shared/nest-interface",
+        "main": "libs/architecture/shared/nest-interface/src/index.ts",
+        "tsConfig": "libs/architecture/shared/nest-interface/tsconfig.lib.json",
+        "assets": ["libs/architecture/shared/nest-interface/*.md"]
+      }
+    }
+  }
+}

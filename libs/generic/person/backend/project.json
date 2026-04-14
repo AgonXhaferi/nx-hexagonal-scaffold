@@ -1,0 +1,9 @@
+{
+  "name": "person-backend",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/generic/person/backend/src",
+  "projectType": "library",
+  "tags": [],
+  "// targets": "to see all targets run: nx show project person-backend --web",
+  "targets": {}
+}
